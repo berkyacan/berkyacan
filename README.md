@@ -65,3 +65,15 @@ A full-stack system for finding, reserving and paying for EV charging, with sepa
 **Co-founder · Bugless Digital**
 - Design and deliver CRM systems and AI-powered automation workflows for small and medium-sized businesses
 - Handle the full cycle with clients: discovery, requirements, build, and handover
+- Build and launch the studio's own products as part of a small team, working across development, product and marketing
+
+### 📦 Products I've worked on at Bugless Digital
+
+Small-team products where I contributed to development (different parts in each product, using an AI-assisted workflow), product development and marketing. Repositories are owned by the company and are mostly private.
+
+| Product | What it is | Stack |
+| --- | --- | --- |
+| **🎵 PlayMyJam** | Venue music platform: guests scan a QR code at the table, pick songs from the venue's library and queue them with tokens, and the venue's player plays them. Includes a venue panel, a super-admin CRM, payments, and web, mobile and desktop apps | Next.js, React, Supabase, iyzico, Vercel |
+| **🏋️ Spotter** | Fitness marketplace that connects licensed personal trainers with students and gyms, with one mobile app for all roles and web panels for trainers, gyms and admins | Expo / React Native, Next.js, Supabase, Turborepo |
+| **💰 [Finage](https://github.com/taneryldrm/finage)** | Personal finance app with wallets, transactions entered manually, in natural language or from receipts, installments and recurring payments, and AI-powered insights | Expo / React Native, Next.js, pnpm monorepo |
+| **✅ tik** | AI-powered to-do and planning app with brain-dump capture, procrastination breaking, home-screen widgets and a Pro subscription | Expo / React Native, SQLite, Vercel Functions, RevenueCat |
